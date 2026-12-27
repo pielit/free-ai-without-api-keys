@@ -44,8 +44,8 @@ Tiada API key kerana tiada API. Hadnya hanyalah perkakasan anda.
 ## ⚠️ Baca dulu
 
 - **"Tanpa had"** biasanya bermaksud *terhad kadar*, *disponsorkan iklan*, atau *bertanda air*.
-| Alat pelayar yang menjana kandungan **tetap menghantar prom anda ke awan** — jangan letak maklumat sulit dalam prom melainkan alat itu tempatan.
-| Terma percuma berubah tiap bulan — halaman ini tangkapan Disember 2026; semak halaman asal setiap alat.
+- Alat pelayar yang menjana kandungan **tetap menghantar prom anda ke awan** — jangan letak maklumat sulit dalam prom melainkan alat itu tempatan.
+- Terma percuma berubah tiap bulan — halaman ini tangkapan Disember 2026; semak halaman asal setiap alat.
 
 ---
 
