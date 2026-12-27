@@ -63,6 +63,14 @@ Genuinely free video generation without a key is rare — most is local (ComfyUI
 - Browser tools that generate still **send your prompt to a cloud service** — keep private details out of prompts unless the tool is local.
 - Free-tier models change monthly. This page is a snapshot (Dec 2026); check each tool's own page before relying on it.
 
+## 📚 Deep dives (Dec 2026)
+
+Guides researched from vendor pricing pages, independent leaderboards and real community threads:
+
+- [`docs/claude.md`](docs/claude.md) — Claude plans, model family (Fable 5.2 / Opus 5.6 / Sonnet 5.6), API pricing, what it wins at, what V2EX actually says
+- [`docs/chatgpt.md`](docs/chatgpt.md) — ChatGPT plans, the whole GPT-6 family, Intelligent UI, what it wins at, community quota talk
+- [`docs/ai-landscape-2026.md`](docs/ai-landscape-2026.md) — Claude vs ChatGPT vs Gemini vs DeepSeek vs Grok: who is best at what, open-weight models, pricing quick reference
+
 ## 🇲🇾 Versi Bahasa Melayu
 
 Terjemahan ringkas tersedia di [`README_ms.md`](README_ms.md) — cara menjana AI percuma tanpa token atau API key.
