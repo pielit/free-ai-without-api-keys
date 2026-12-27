@@ -75,6 +75,10 @@ Guides researched from vendor pricing pages, independent leaderboards and real c
 
 Terjemahan ringkas tersedia di [`README_ms.md`](README_ms.md) — cara menjana AI percuma tanpa token atau API key.
 
+## ☕ Support
+
+Find this useful? You can support continued work via PayPal — every little bit helps: **[Donate via PayPal](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=suhaimibakri%40rocketmail.com&currency_code=USD)**.
+
 ## License
 
 [MIT](LICENSE) — the list itself is CC0-grade common knowledge; do whatever you like. Individual tools keep their own licenses.
